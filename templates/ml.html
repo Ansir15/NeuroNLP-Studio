@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Machine Learning</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<h1>Machine Learning Algorithms</h1>
+
+<form action="/ml" method="POST" enctype="multipart/form-data">
+
+    <label>Upload CSV Dataset</label>
+    <br><br>
+
+    <input type="file" name="file" required>
+
+    <br><br>
+
+    <select name="algorithm">
+
+        <option value="rf">Random Forest</option>
+
+        <option value="dt">Decision Tree</option>
+
+        <option value="lr">Logistic Regression</option>
+
+    </select>
+
+    <br><br>
+
+    <button type="submit">
+        Train Model
+    </button>
+
+</form>
+
+{% if result %}
+
+<div class="result">
+
+    <h2>Result</h2>
+
+    <p>{{ result }}</p>
+
+</div>
+
+{% endif %}
+
+<a href="/">Back Home</a>
+
+</body>
+</html>

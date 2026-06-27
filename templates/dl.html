@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deep Learning</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<h1>Deep Learning Algorithms</h1>
+
+<form action="/dl"
+      method="POST"
+      enctype="multipart/form-data">
+
+    <label>Upload Dataset</label>
+
+    <br><br>
+
+    <input type="file"
+           name="file"
+           required>
+
+    <br><br>
+
+    <button type="submit">
+
+        Train ANN Model
+
+    </button>
+
+</form>
+
+{% if result %}
+
+<div class="result">
+
+    <h2>ANN Result</h2>
+
+    <p>{{ result }}</p>
+
+</div>
+
+{% endif %}
+
+<a href="/">Back Home</a>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Data Analytics Portal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="dashboard-page">
+
+<main class="dashboard">
+
+    <section class="dashboard-hero">
+        <div class="hero-content">
+            <p class="eyebrow">Analytics Dashboard</p>
+            <h1>AI Data Analytics Portal</h1>
+            <p class="hero-copy">
+                Train machine learning models, run deep learning experiments, and use transformer tools from one clean workspace.
+            </p>
+
+            <div class="hero-actions">
+                <a href="/ml">Machine Learning</a>
+                <a href="/dl">Deep Learning</a>
+                <a href="/transformer">Transformers</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-grid" aria-label="Dashboard summary">
+        <div class="stat-tile">
+            <span>Modules</span>
+            <strong>3</strong>
+        </div>
+        <div class="stat-tile">
+            <span>ML Models</span>
+            <strong>3</strong>
+        </div>
+        <div class="stat-tile">
+            <span>AI Tools</span>
+            <strong>4</strong>
+        </div>
+        <div class="stat-tile">
+            <span>Input Type</span>
+            <strong>CSV</strong>
+        </div>
+    </section>
+
+    <section class="module-grid">
+
+        <article class="card module-card">
+            <div class="card-icon">ML</div>
+            <div>
+                <p class="card-kicker">Classic Models</p>
+                <h2>Machine Learning</h2>
+                <p>Build models with Random Forest, Decision Tree, and Logistic Regression using your uploaded dataset.</p>
+            </div>
+            <a href="/ml">
+                <button>Open ML Module</button>
+            </a>
+        </article>
+
+        <article class="card module-card">
+            <div class="card-icon accent-teal">DL</div>
+            <div>
+                <p class="card-kicker">Neural Network</p>
+                <h2>Deep Learning</h2>
+                <p>Train an ANN workflow for deeper pattern learning and evaluate results directly inside the app.</p>
+            </div>
+            <a href="/dl">
+                <button>Open DL Module</button>
+            </a>
+        </article>
+
+        <article class="card module-card">
+            <div class="card-icon accent-rose">AI</div>
+            <div>
+                <p class="card-kicker">NLP Suite</p>
+                <h2>Generative AI</h2>
+                <p>Use question answering, text generation, entity recognition, and association rule mining tools.</p>
+            </div>
+            <a href="/transformer">
+                <button>Open Transformer Module</button>
+            </a>
+        </article>
+
+    </section>
+
+    <section class="workflow-strip">
+        <div>
+            <span class="step-number">01</span>
+            <p>Upload Dataset</p>
+        </div>
+        <div>
+            <span class="step-number">02</span>
+            <p>Select Module</p>
+        </div>
+        <div>
+            <span class="step-number">03</span>
+            <p>Run Model</p>
+        </div>
+        <div>
+            <span class="step-number">04</span>
+            <p>View Result</p>
+        </div>
+    </section>
+
+</main>
+
+</body>
+</html>

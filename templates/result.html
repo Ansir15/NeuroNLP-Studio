@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ title }}</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>{{ title }}</h1>
+
+    <div class="card">
+        {% if result is string %}
+            <p>{{ result }}</p>
+        {% else %}
+            <pre>{{ result }}</pre>
+        {% endif %}
+    </div>
+
+    <a href="/transformer">Back to Transformer</a>
+    <br><br>
+    <a href="/">Back Home</a>
+</div>
+
+</body>
+</html>

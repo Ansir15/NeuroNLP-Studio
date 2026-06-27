@@ -1,0 +1,10 @@
+flask
+pandas
+numpy
+scikit-learn
+tensorflow
+transformers
+torch
+mlxtend
+speechrecognition
+pyttsx3

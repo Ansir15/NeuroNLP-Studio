@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Transformer Models</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<h1>Transformer Models</h1>
+
+<hr>
+
+<h2>Question Answering</h2>
+
+<form action="/qa" method="POST">
+
+    <textarea
+        name="context"
+        rows="6"
+        cols="80"
+        placeholder="Enter Context"
+        required>
+    </textarea>
+
+    <br><br>
+
+    <input type="text"
+           name="question"
+           placeholder="Ask Question"
+           required>
+
+    <br><br>
+
+    <button type="submit">
+        Get Answer
+    </button>
+
+</form>
+
+<hr>
+
+<h2>Text Generation</h2>
+
+<form action="/generate" method="POST">
+
+    <input type="text"
+           name="text"
+           placeholder="Enter Prompt"
+           required>
+
+    <br><br>
+
+    <button type="submit">
+
+        Generate Text
+
+    </button>
+
+</form>
+
+<hr>
+
+<h2>Named Entity Recognition</h2>
+
+<form action="/ner" method="POST">
+
+    <textarea
+        name="text"
+        rows="5"
+        cols="80"
+        placeholder="Enter Text"
+        required>
+    </textarea>
+
+    <br><br>
+
+    <button type="submit">
+        Detect Entities
+    </button>
+
+</form>
+
+<hr>
+
+<h2>Apriori Association Rule Mining</h2>
+
+<form action="/apriori"
+      method="POST"
+      enctype="multipart/form-data">
+
+    <input type="file"
+           name="file"
+           required>
+
+    <br><br>
+
+    <button type="submit">
+
+        Generate Rules
+
+    </button>
+
+</form>
+
+<br>
+
+<a href="/">Back Home</a>
+
+</body>
+</html>
